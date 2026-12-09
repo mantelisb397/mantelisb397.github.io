@@ -70,7 +70,23 @@
     </div>
   </header>
 
-  <main class="main"><section id="competencies" class="section"><div class="container section-title"><h2>Kompetencijų pažanga</h2><p>Programavimo įgūdžių progreso lenta</p></div><div class="container"><div class="xp-summary"><div>Bendras XP<strong>160 XP</strong></div><div>Lygis<strong>3</strong></div><div>Rangas<strong>Specialistas</strong></div></div><div class="xp-progress"><label for="xp-bar">Progresas iki 4 lygio – 160 / 300 XP (53,3 %)</label><progress id="xp-bar" value="160" max="300">53,3 %</progress></div><div class="xp-summary xp-stats"><div>Įgūdžiai<strong>8</strong></div><div>Atlikta<strong>3</strong></div><div>Atliktų procentas<strong>37,5 %</strong></div></div><div class="skill-kanban"><section class="kanban-column planned"><h3>Planuojama</h3><article class="kanban-card"><h4>JavaScript įvykiai</h4><div class="kanban-meta"><span>Būsena: Planuojama</span><strong>60 XP</strong></div></article><article class="kanban-card"><h4>DOM valdymas</h4><div class="kanban-meta"><span>Būsena: Planuojama</span><strong>50 XP</strong></div></article></section><section class="kanban-column learning"><h3>Mokomasi</h3><article class="kanban-card"><h4>CSS animacijos</h4><div class="kanban-meta"><span>Būsena: Mokomasi</span><strong>50 XP</strong></div></article><article class="kanban-card"><h4>Formų validacija</h4><div class="kanban-meta"><span>Būsena: Mokomasi</span><strong>40 XP</strong></div></article><article class="kanban-card"><h4>MATLAB</h4><div class="kanban-meta"><span>Būsena: Mokomasi</span><strong>60 XP</strong></div></article></section><section class="kanban-column completed"><h3>Atlikta</h3><article class="kanban-card"><h4>HTML pagrindai</h4><div class="kanban-meta"><span>Būsena: Atlikta</span><strong>60 XP</strong></div></article><article class="kanban-card"><h4>GitHub Pages</h4><div class="kanban-meta"><span>Būsena: Atlikta</span><strong>40 XP</strong></div></article><article class="kanban-card"><h4>Flexbox ir Grid</h4><div class="kanban-meta"><span>Būsena: Atlikta</span><strong>60 XP</strong></div></article></section></div><p class="mt-4">Bendra visų įgūdžių vertė: 420 XP. Patirties taškai skaičiuojami už atliktus įgūdžius. Duomenys pavyzdiniai.</p></div></section></main>
+  <main class="main">
+    <section id="competencies" class="section">
+      <div class="container section-title"><h2>Kompetencijų pažanga</h2><p>Programavimo įgūdžių progreso lenta</p></div>
+      <div class="container">
+        <div class="xp-summary" aria-live="polite"><div>Bendras XP<strong id="total-xp">0 XP</strong></div><div>Lygis<strong id="current-level">1</strong></div><div>Rangas<strong id="current-rank">Pradedantysis</strong></div></div>
+        <div class="xp-progress"><label id="xp-label" for="xp-bar">Progresas iki kito lygio</label><progress id="xp-bar" value="0" max="100"></progress></div>
+        <div class="xp-summary xp-stats" aria-live="polite"><div>Įgūdžiai<strong id="skill-count">0</strong></div><div>Atlikta<strong id="completed-count">0</strong></div><div>Atliktų procentas<strong id="completed-percent">0 %</strong></div></div>
+        <div class="skill-kanban">
+          <section class="kanban-column planned"><h3>Planuojama</h3><div id="skills-planned"></div></section>
+          <section class="kanban-column learning"><h3>Mokomasi</h3><div id="skills-learning"></div></section>
+          <section class="kanban-column completed"><h3>Atlikta</h3><div id="skills-completed"></div></section>
+        </div>
+        <p class="mt-4">Bendra visų įgūdžių vertė: 420 XP. Patirties taškai skaičiuojami už atliktus įgūdžius. Būsenos išsaugomos šioje naršyklėje.</p>
+        <noscript>Įjunkite JavaScript, kad galėtumėte naudotis kompetencijų moduliu.</noscript>
+      </div>
+    </section>
+  </main>
 
   <footer id="footer" class="footer">
 
@@ -116,6 +132,7 @@
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
+  <script src="assets/js/custom.js"></script>
 </body>
 
 </html>
